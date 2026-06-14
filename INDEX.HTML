@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fintech - FinTrack</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./CSS/style.css">
+</head>
+<body class="bg-[#0b0f19] text-[#f3f4f6] min-h-screen antialiased">
+
+    <div class="flex flex-col md:flex-row min-h-screen w-full">
+        
+        <aside class="w-full md:w-64 bg-[#111827] border-b md:border-b-0 md:border-r border-[#1f2937] flex flex-col p-6">
+            <div class="text-xl font-bold text-[#00e676] mb-8 flex items-center gap-2">
+                <span class="logo-icon">🟩</span> FinTrack
+            </div>
+            
+            <nav class="mb-6">
+                <p class="text-xs text-[#6b7280] tracking-wider mb-3 font-semibold">PRINCIPAL</p>
+                <ul class="space-y-2">
+                    <li><a href="#" class="text-[#9ca3af] hover:text-white hover:bg-[#1f2937] block py-2 px-3 rounded-md transition">Dashboard</a></li>
+                    <li class="bg-[#1f2937] text-white rounded-md border-l-4 border-[#00e676]"><a href="#" class="block py-2 px-3 font-medium">Valor Inicial</a></li>
+                    <li><a href="#" class="text-[#9ca3af] hover:text-white hover:bg-[#1f2937] block py-2 px-3 rounded-md transition">Despesas Fixas</a></li>
+                    <li><a href="#" class="text-[#9ca3af] hover:text-white hover:bg-[#1f2937] block py-2 px-3 rounded-md transition">Desp. Atípicas</a></li>
+                </ul>
+            </nav>
+            
+            <nav class="mb-8">
+                <p class="text-xs text-[#6b7280] tracking-wider mb-3 font-semibold">RELATÓRIOS</p>
+                <ul class="space-y-2">
+                    <li><a href="#" class="text-[#9ca3af] hover:text-white hover:bg-[#1f2937] block py-2 px-3 rounded-md transition">Extrato</a></li>
+                    <li><a href="#" class="text-[#9ca3af] hover:text-white hover:bg-[#1f2937] block py-2 px-3 rounded-md transition">Histórico</a></li>
+                </ul>
+            </nav>
+            
+            <div class="mt-auto flex items-center gap-3 bg-[#1f2937] p-3 rounded-lg hidden md:flex">
+                <div class="bg-[#00bcd4] w-9 h-9 rounded-full flex items-center justify-center font-bold text-gray-900 text-sm">JO</div>
+                <div class="user-info">
+                    <h4 class="text-sm font-semibold">Jéssica Oliveira</h4>
+                    <span class="text-xs text-[#9ca3af]">Conta Pessoal</span>
+                </div>
+            </div>
+        </aside>
+
+        <main class="flex-1 p-6 md:p-8 overflow-y-auto">
+            
+            <header class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-6">
+                <div class="header-titles">
+                    <h1 class="text-2xl font-semibold">Cadastro de <span class="text-[#00e676]">Valor Inicial</span></h1>
+                    <p class="text-sm text-[#6b7280]">FinTrack - Controle Financeiro - Novo Registro</p>
+                </div>
+                <span class="bg-[#064e3b] text-[#00e676] px-4 py-1.5 rounded-full text-sm font-medium">Abril 2026</span>
+            </header>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                
+                <section class="lg:col-span-2 bg-[#111827] border border-[#1f2937] rounded-xl p-6">
+                    <div class="flex items-center gap-4 mb-6">
+                        <span class="bg-[#064e3b] p-3 rounded-lg text-2xl">💲</span>
+                        <div>
+                            <h3 class="text-lg font-medium">Entrada Financeira</h3>
+                            <p class="text-sm text-[#9ca3af]">Informe sua renda ou outro valor inicial do mês</p>
+                        </div>
+                    </div>
+
+                    <form class="space-y-5">
+                        <div class="form-group">
+                            <label class="block text-xs text-[#9ca3af] mb-2 font-semibold tracking-wider">TIPO DE ENTRADA</label>
+                            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                                <button type="button" class="bg-[#064e3b] border border-[#00e676] text-white py-3 px-2 rounded-md text-sm font-medium transition cursor-pointer text-center">💼 Salário</button>
+                                <button type="button" class="bg-[#1f2937] hover:bg-[#252f3f] text-white py-3 px-2 rounded-md text-sm transition cursor-pointer text-center">📦 Freelance</button>
+                                <button type="button" class="bg-[#1f2937] hover:bg-[#252f3f] text-white py-3 px-2 rounded-md text-sm transition cursor-pointer text-center">📈 Investimento</button>
+                                <button type="button" class="bg-[#1f2937] hover:bg-[#252f3f] text-white py-3 px-2 rounded-md text-sm transition cursor-pointer text-center">➕ Outro</button>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs text-[#9ca3af] mb-2 font-semibold">VALOR RECEBIDO *</label>
+                                <input type="text" value="R$ 5.200,00" class="w-full bg-[#1f2937] border border-[#00e676] text-white p-3 rounded-md focus:outline-none focus:ring-1 focus:ring-[#00e676]">
+                                <span class="text-xs text-[#00e676] mt-1 block">✓ Valor válido</span>
+                            </div>
+                            <div>
+                                <label class="block text-xs text-[#9ca3af] mb-2 font-semibold">CATEGORIA</label>
+                                <select class="w-full bg-[#1f2937] border border-[#374151] text-white p-3 rounded-md focus:outline-none focus:ring-1 focus:ring-[#00e676]">
+                                    <option>Salário CLT</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs text-[#9ca3af] mb-2 font-semibold">DATA DE RECEBIMENTO *</label>
+                                <input type="date" value="2026-05-04" class="w-full bg-[#1f2937] border border-[#374151] text-white p-3 rounded-md focus:outline-none focus:ring-1 focus:ring-[#00e676]">
+                            </div>
+                            <div>
+                                <label class="block text-xs text-[#9ca3af] mb-2 font-semibold">MÊS DE REFERÊNCIA</label>
+                                <input type="month" value="2026-04" class="w-full bg-[#1f2937] border border-[#374151] text-white p-3 rounded-md focus:outline-none focus:ring-1 focus:ring-[#00e676]">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs text-[#9ca3af] mb-2 font-semibold">OBSERVAÇÃO (OPCIONAL)</label>
+                            <textarea placeholder="Ex: 13º salário, bônus trimestral..." class="w-full h-20 bg-[#1f2937] border border-[#374151] text-white p-3 rounded-md resize-none focus:outline-none focus:ring-1 focus:ring-[#00e676]"></textarea>
+                        </div>
+
+                        <div class="flex items-center justify-between gap-4 pt-2">
+                            <button type="reset" class="bg-[#1f2937] hover:bg-[#252f3f] text-[#9ca3af] hover:text-white py-3.5 px-6 rounded-lg text-sm font-medium transition cursor-pointer">Limpar</button>
+                            <button type="submit" class="flex-1 bg-[#00e676] text-[#0b0f19] py-3.5 px-4 rounded-lg font-bold text-sm shadow-[0_4px_14px_rgba(0,230,118,0.3)] hover:bg-[#00c862] transition cursor-pointer text-center">✓ Registrar Entrada</button>
+                        </div>
+                    </form>
+                </section>
+
+                <aside class="flex flex-col gap-6">
+                    <div class="bg-[#111827] border border-[#1f2937] rounded-xl p-6">
+                        <p class="text-xs text-[#00e676] font-bold tracking-wider">SALDO DISPONÍVEL - ABR 2026</p>
+                        <h2 class="text-3xl font-bold my-3">R$ 5.200,00</h2>
+                        <p class="text-xs text-[#9ca3af]">Nenhuma despesa cadastrada ainda.</p>
+                        <div class="h-1 bg-[#00e676] rounded-full mt-4"></div>
+                    </div>
+
+                    <div class="bg-[#111827] border border-[#1f2937] rounded-xl p-6">
+                        <div class="space-y-1">
+                            <div class="flex justify-between py-3 text-sm text-[#9ca3af] border-b border-[#1f2937]"><span class="font-medium">Entradas no mês</span><span class="text-[#00e676] font-semibold">R$ 5.200,00</span></div>
+                            <div class="flex justify-between py-3 text-sm text-[#9ca3af] border-b border-[#1f2937]"><span class="font-medium">Despesas fixas</span><span class="font-semibold">R$ 0,00</span></div>
+                            <div class="flex justify-between py-3 text-sm text-[#9ca3af] border-b border-[#1f2937]"><span class="font-medium">Despesas atípicas</span><span class="font-semibold">R$ 0,00</span></div>
+                            <div class="flex justify-between py-3 text-sm pt-4"><span class="font-bold text-white">Saldo final estimado</span><span class="text-[#00e676] font-bold">R$ 5.200,00</span></div>
+                        </div>
+                    </div>
+
+                    <div class="bg-[#111827] border border-[#16a34a] rounded-xl p-5 text-xs text-[#9ca3af]">
+                        <p class="text-white font-bold mb-1 flex items-center gap-1">💡 Dica</p>
+                        <p class="leading-relaxed">Registre o valor inicial antes de cadastrar despesas. Você pode adicionar múltiplas fontes de renda para o mesmo mês.</p>
+                    </div>
+                </aside>
+            </div>
+
+        </main>
+    </div>
+
+</body>
+</html>

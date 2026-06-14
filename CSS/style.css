@@ -1,0 +1,19 @@
+/* CONFIGURAÇÕES GERAIS E CUSTOMIZAÇÕES FINAS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Garante o comportamento correto do scroll na área de conteúdo */
+body {
+    overflow-x: hidden;
+}
+
+/* Customização dos seletores de data nativos para combinar com o tema dark */
+input[type="date"]::-webkit-calendar-picker-indicator,
+input[type="month"]::-webkit-calendar-picker-indicator {
+    filter: invert(1);
+    cursor: pointer;
+}
